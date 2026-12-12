@@ -274,3 +274,6 @@ Have an idea? [Open an issue](https://github.com/shrinathsnayak/cloudflare-exper
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+<!-- yummyseo link -->
+Also by the same maker: [ReadMyShelf](https://readmyshelf.com): Public bookshelf page you can share or embed
